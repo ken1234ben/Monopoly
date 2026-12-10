@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 import { initializeApp } from 'firebase/app';
 import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from 'firebase/auth';
 import { getFirestore, doc, getDoc, setDoc, updateDoc, onSnapshot, collection } from 'firebase/firestore';
+import { firebaseConfig as localFirebaseConfig } from './firebaseConfig';
 import {
   Users, Play, Copy, Check, Volume2, VolumeX, MessageSquare, Send,
   Building2, Home, Gavel, ArrowLeftRight, ShieldAlert, Trophy, Sparkles,
@@ -14,7 +15,7 @@ import {
 // ============================================================================
 const firebaseConfig = typeof __firebase_config !== 'undefined'
   ? JSON.parse(__firebase_config)
-  : { apiKey: "demo", authDomain: "demo.firebaseapp.com", projectId: "demo" };
+  : localFirebaseConfig;
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
