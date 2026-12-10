@@ -450,7 +450,7 @@ function createInitialGameState(playersList) {
     logs: [
       {
         id: Date.now(),
-        text: `Welcome to Monopoly Royale! ${formattedPlayers[0].name} rolls first.`,
+        text: `Welcome to MONOPOLY ROYALE Ken X Kasy! ${formattedPlayers[0].name} rolls first.`,
         type: 'system',
         ts: Date.now(),
       },
@@ -2135,7 +2135,7 @@ export default function App() {
             </div>
             <div>
               <h1 className="text-xl sm:text-2xl font-black tracking-tight bg-gradient-to-r from-white via-emerald-100 to-amber-200 bg-clip-text text-transparent">
-                MONOPOLY ROYALE
+                MONOPOLY ROYALE Ken X Kasy
               </h1>
               <p className="text-[11px] uppercase tracking-[0.22em] text-emerald-400/80 font-semibold">
                 Luxury Multiplayer Edition
@@ -2512,7 +2512,7 @@ export default function App() {
         <div className="flex items-center gap-2.5">
           <span className="text-xl">🎩</span>
           <span className="font-black tracking-tight text-sm sm:text-base bg-gradient-to-r from-white to-emerald-300 bg-clip-text text-transparent">
-            MONOPOLY ROYALE
+            MONOPOLY ROYALE Ken X Kasy
           </span>
           {mode === 'ONLINE' && (
             <button
